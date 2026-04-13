@@ -1,0 +1,28 @@
+# Core web framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# Azure OpenAI SDK
+openai>=1.40.0
+
+# Azure Identity (DefaultAzureCredential)
+azure-identity>=1.17.0
+
+# Azure AI Content Safety (Prompt Shield)
+azure-ai-contentsafety>=1.0.0
+
+# Azure AI Search (RAG)
+azure-search-documents>=11.6.0
+
+# Azure AI Projects SDK (AI Foundry)
+azure-ai-projects>=1.0.0
+
+# Configuration
+pydantic-settings>=2.4.0
+python-dotenv>=1.0.0
+
+# CLI progress bar (upload-documents.py)
+tqdm>=4.66.0
+
+# Optional: PDF support in upload-documents.py
+# pypdf>=4.0.0
